@@ -3,9 +3,9 @@
 What a single Tesla T4 (free Colab tier) actually does, measured rather than read
 off a datasheet. Everything is in [`phase1_fundamentals.ipynb`](phase1_fundamentals.ipynb).
 
-**Hardware:** Tesla T4 — 40 SMs, warp size 32, 15.6 GB, compute capability 7.5
-**Software (latest run, Dec 2026):** torch 2.14.1+cu130 · triton 3.8.0 · CUDA 13.0 · Python 3.13
-**Datasheet peaks used:** FP32 8.1 TFLOP/s · FP16 Tensor Core 65 TFLOP/s · DRAM 320 GB/s
+- **Hardware:** Tesla T4 — 40 SMs, warp size 32, 15.6 GB, compute capability 7.5
+- **Software (latest run, Dec 2026):** torch 2.14.1+cu130 · triton 3.8.0 · CUDA 13.0 · Python 3.13
+- **Datasheet peaks used:** FP32 8.1 TFLOP/s · FP16 Tensor Core 65 TFLOP/s · DRAM 320 GB/s
 
 Unless noted otherwise, the numbers below come from the notebook as committed
 (CUDA-event timing, warm-up excluded, median of 10–30 runs).
